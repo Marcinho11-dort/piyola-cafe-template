@@ -1,0 +1,14 @@
+{
+  "name": "piyola-cafe-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Шаблон сайта кофейни с 3D-пиёлой",
+  "scripts": {
+    "build": "esbuild src/scene3d.js --bundle --minify --format=iife --global-name=Piyola3D --target=es2019 --legal-comments=eof --outfile=assets/piyola-3d.js",
+    "serve": "python3 -m http.server 8080"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.187.0"
+  }
+}
